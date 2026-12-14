@@ -227,7 +227,7 @@ window.SITE_DATA = {
   projects: [
     {
       id: "yt-short-1",
-      title: { en: "New AI Video", ar: "فيديو جديد" },
+      title: { en: "Donia Ammar Personal Brand", ar: "دنيا عمّار - براند شخصي" },
       categories: ["ai"],
       description: { en: "", ar: "" },
       details: { en: "", ar: "" },
