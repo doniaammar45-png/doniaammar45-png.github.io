@@ -240,8 +240,8 @@ window.SITE_DATA = {
     },
     {
       id: "yt-short-2",
-      title: { en: "New AI Video", ar: "فيديو جديد" },
-      categories: ["ai"],
+      title: { en: "Dental Clinic", ar: "عيادة أسنان" },
+      categories: ["healthcare", "social"],
       description: { en: "", ar: "" },
       details: { en: "", ar: "" },
       tools: [],
@@ -362,20 +362,6 @@ window.SITE_DATA = {
       placeholder: true,
       thumbnail: "",
       video: { url: "", aspect: "16:9" }
-    },
-    {
-      id: "dental-clinic",
-      title: { en: "Dental Clinic Advertisement", ar: "إعلان عيادة أسنان" },
-      categories: ["healthcare", "social"],
-      description: { en: "A trust-building advertisement concept for a dental clinic.",
-                     ar: "فكرة إعلان لعيادة أسنان يركز على بناء الثقة." },
-      details: { en: "", ar: "" },
-      tools: [],
-      duration: "",
-      type: "concept",
-      placeholder: true,
-      thumbnail: "",
-      video: { url: "", aspect: "9:16" }
     },
     {
       id: "beauty-clinic",
