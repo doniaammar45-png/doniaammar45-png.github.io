@@ -63,7 +63,7 @@ window.SITE_DATA = {
       ar: "مرحباً دنيا، اطلعت على أعمالك وأود التحدث معك بخصوص مشروع."
     },
     email: "doniaammar61@yahoo.com",          // e.g. "hello@doniaammar.com"
-    linkedin: "",       // full URL, e.g. "https://www.linkedin.com/in/your-name"
+    linkedin: "https://www.linkedin.com/in/donia-ammar-3373a4222/",       // full URL, e.g. "https://www.linkedin.com/in/your-name"
     behance: "",        // full URL
     facebook: "",       // full URL
     instagram: ""       // full URL
