@@ -252,19 +252,6 @@ window.SITE_DATA = {
       video: { url: "https://youtube.com/shorts/6qOkISHkGE4", aspect: "9:16" }
     },
     {
-      id: "yt-short-3",
-      title: { en: "New AI Video", ar: "فيديو جديد" },
-      categories: ["ai"],
-      description: { en: "", ar: "" },
-      details: { en: "", ar: "" },
-      tools: [],
-      duration: "",
-      type: "concept",
-      placeholder: false,
-      thumbnail: "",
-      video: { url: "https://youtube.com/shorts/NPnZkm1-xzg", aspect: "9:16" }
-    },
-    {
       id: "saudi-event",
       title: { en: "Saudi Event Promo", ar: "إعلان فعالية في السعودية" },
       categories: ["ai", "campaigns"],
@@ -277,6 +264,19 @@ window.SITE_DATA = {
       placeholder: false,
       thumbnail: "assets/images/saudia-event.jpg",
       video: { url: "assets/videos/saudia-event.mp4", aspect: "9:16" }
+    },
+    {
+      id: "yt-short-3",
+      title: { en: "Discover Dubai", ar: "اكتشف دبي" },
+      categories: ["ai", "campaigns"],
+      description: { en: "An AI video about discovering Dubai.", ar: "فيديو بالذكاء الاصطناعي عن اكتشاف دبي." },
+      details: { en: "", ar: "" },
+      tools: [],
+      duration: "",
+      type: "concept",
+      placeholder: false,
+      thumbnail: "",
+      video: { url: "https://youtube.com/shorts/NPnZkm1-xzg", aspect: "9:16" }
     },
     {
       id: "family-breakfast",
