@@ -279,6 +279,19 @@ window.SITE_DATA = {
       video: { url: "https://youtube.com/shorts/NPnZkm1-xzg", aspect: "9:16" }
     },
     {
+      id: "grok-video-1",
+      title: { en: "New AI Video", ar: "فيديو جديد" },
+      categories: ["ai"],
+      description: { en: "", ar: "" },
+      details: { en: "", ar: "" },
+      tools: ["Grok"],
+      duration: "0:10",
+      type: "concept",
+      placeholder: false,
+      thumbnail: "",
+      video: { url: "assets/videos/grok-video-3e20cddb-e0f1-4b14-b7b4-bb735c5f3252.mp4", aspect: "9:16" }
+    },
+    {
       id: "family-breakfast",
       title: { en: "Family Breakfast Commercial", ar: "إعلان فطار العيلة" },
       categories: ["ai", "food"],
