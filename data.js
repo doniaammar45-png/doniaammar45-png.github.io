@@ -239,6 +239,19 @@ window.SITE_DATA = {
       video: { url: "https://youtube.com/shorts/_2r4hz7w3bY", aspect: "9:16" }
     },
     {
+      id: "yt-short-2",
+      title: { en: "New AI Video", ar: "فيديو جديد" },
+      categories: ["ai"],
+      description: { en: "", ar: "" },
+      details: { en: "", ar: "" },
+      tools: [],
+      duration: "",
+      type: "concept",
+      placeholder: false,
+      thumbnail: "",
+      video: { url: "https://youtube.com/shorts/6qOkISHkGE4", aspect: "9:16" }
+    },
+    {
       id: "saudi-event",
       title: { en: "Saudi Event Promo", ar: "إعلان فعالية في السعودية" },
       categories: ["ai", "campaigns"],
