@@ -31,7 +31,7 @@ window.SITE_DATA = {
 
     // Your CV. Put the PDF in assets/documents/ and set available: true.
     cv: {
-      path: "assets/documents/Donia-Ammar-CV.pdf",
+      path: "assets/documents/Donia Ammar CV.pdf",
       available: true
     },
 
