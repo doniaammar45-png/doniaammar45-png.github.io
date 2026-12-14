@@ -62,7 +62,7 @@ window.SITE_DATA = {
       en: "Hi Donia, I found your portfolio and I'd like to talk about a project.",
       ar: "مرحباً دنيا، اطلعت على أعمالك وأود التحدث معك بخصوص مشروع."
     },
-    email: "",          // e.g. "hello@doniaammar.com"
+    email: "doniaammar61@yahoo.com",          // e.g. "hello@doniaammar.com"
     linkedin: "",       // full URL, e.g. "https://www.linkedin.com/in/your-name"
     behance: "",        // full URL
     facebook: "",       // full URL
