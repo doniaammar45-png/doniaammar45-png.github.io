@@ -239,20 +239,6 @@ window.SITE_DATA = {
       video: { url: "https://youtube.com/shorts/_2r4hz7w3bY", aspect: "9:16" }
     },
     {
-      id: "chocolate-milk",
-      title: { en: "Chocolate Milk Product Commercial", ar: "إعلان منتج حليب بالشوكولاتة" },
-      categories: ["ai", "product", "food"],
-      description: { en: "A cinematic AI commercial concept for a chocolate milk drink.",
-                     ar: "فكرة إعلان سينمائي بالذكاء الاصطناعي لمشروب حليب بالشوكولاتة." },
-      details: { en: "", ar: "" },     // longer write-up shown in the video window
-      tools: [],                       // e.g. ["Grok", "CapCut"]
-      duration: "0:24",                    // e.g. "0:30"
-      type: "concept",
-      placeholder: false,
-      thumbnail: "",
-      video: { url: "https://youtube.com/shorts/R2FPP1sdDnI", aspect: "9:16" }
-    },
-    {
       id: "yt-short-2",
       title: { en: "Dental Clinic", ar: "عيادة أسنان" },
       categories: ["healthcare", "social"],
@@ -278,6 +264,20 @@ window.SITE_DATA = {
       placeholder: false,
       thumbnail: "assets/images/saudia-event.jpg",
       video: { url: "assets/videos/saudia-event.mp4", aspect: "9:16" }
+    },
+    {
+      id: "chocolate-milk",
+      title: { en: "Chocolate Milk Product Commercial", ar: "إعلان منتج حليب بالشوكولاتة" },
+      categories: ["ai", "product", "food"],
+      description: { en: "A cinematic AI commercial concept for a chocolate milk drink.",
+                     ar: "فكرة إعلان سينمائي بالذكاء الاصطناعي لمشروب حليب بالشوكولاتة." },
+      details: { en: "", ar: "" },     // longer write-up shown in the video window
+      tools: [],                       // e.g. ["Grok", "CapCut"]
+      duration: "0:24",                    // e.g. "0:30"
+      type: "concept",
+      placeholder: false,
+      thumbnail: "",
+      video: { url: "https://youtube.com/shorts/R2FPP1sdDnI", aspect: "9:16" }
     },
     {
       id: "yt-short-3",
