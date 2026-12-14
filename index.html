@@ -318,7 +318,14 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data.js"></script>
-  <script src="script.js"></script>
+  <!-- Always load the latest content (avoids old cached versions after updates) -->
+  <script>
+    (function () {
+      var v = Date.now();
+      document.write('<script src="data.js?v=' + v + '"><\/script>' +
+                     '<script src="script.js?v=' + v + '"><\/script>');
+    })();
+  </script>
+  <noscript></noscript>
 </body>
 </html>
