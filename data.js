@@ -235,7 +235,7 @@ window.SITE_DATA = {
       duration: "",
       type: "concept",
       placeholder: false,
-      thumbnail: "",
+      thumbnail: "https://i.ytimg.com/vi/_2r4hz7w3bY/oardefault.jpg",
       video: { url: "https://youtube.com/shorts/_2r4hz7w3bY", aspect: "9:16" }
     },
     {
@@ -248,7 +248,7 @@ window.SITE_DATA = {
       duration: "",
       type: "concept",
       placeholder: false,
-      thumbnail: "",
+      thumbnail: "https://i.ytimg.com/vi/6qOkISHkGE4/oardefault.jpg",
       video: { url: "https://youtube.com/shorts/6qOkISHkGE4", aspect: "9:16" }
     },
     {
@@ -276,7 +276,7 @@ window.SITE_DATA = {
       duration: "0:24",                    // e.g. "0:30"
       type: "concept",
       placeholder: false,
-      thumbnail: "",
+      thumbnail: "https://i.ytimg.com/vi/R2FPP1sdDnI/oardefault.jpg",
       video: { url: "https://youtube.com/shorts/R2FPP1sdDnI", aspect: "9:16" }
     },
     {
@@ -289,7 +289,7 @@ window.SITE_DATA = {
       duration: "",
       type: "concept",
       placeholder: false,
-      thumbnail: "",
+      thumbnail: "https://i.ytimg.com/vi/NPnZkm1-xzg/oardefault.jpg",
       video: { url: "https://youtube.com/shorts/NPnZkm1-xzg", aspect: "9:16" }
     },
     {
