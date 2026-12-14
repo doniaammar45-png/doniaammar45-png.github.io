@@ -37,7 +37,7 @@ window.SITE_DATA = {
 
     // Hero image. Leave "" to show the "DA" monogram design (no photo).
     // If you ever want a photo: put it in assets/images/ and write its path here.
-    profilePhoto: "",
+    profilePhoto: "assets/images/WhatsApp%20Image%202026-12-07%20at%201.34.44%20PM.jpeg",
 
     // Optional background showreel in the hero (muted, looping MP4).
     // Leave mp4 empty to use the animated gradient background only.
