@@ -294,7 +294,7 @@ window.SITE_DATA = {
     },
     {
       id: "grok-video-1",
-      title: { en: "New AI Video", ar: "فيديو جديد" },
+      title: { en: "Video AI", ar: "فيديو بالذكاء الاصطناعي" },
       categories: ["ai"],
       description: { en: "", ar: "" },
       details: { en: "", ar: "" },
