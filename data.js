@@ -57,7 +57,7 @@ window.SITE_DATA = {
   contact: {
     // WhatsApp number in international format, digits only, no + or spaces.
     // Example for Egypt: "201001234567"
-    whatsapp: "",
+    whatsapp: "201206836474",
     whatsappMessage: {
       en: "Hi Donia, I found your portfolio and I'd like to talk about a project.",
       ar: "مرحباً دنيا، اطلعت على أعمالك وأود التحدث معك بخصوص مشروع."
