@@ -323,7 +323,7 @@
         const title = L(p.title);
         const typeLabel = p.type === "client" ? t("portfolio.client") : t("portfolio.concept");
         const thumb = has(p.thumbnail)
-          ? `<img src="${esc(p.thumbnail)}" alt="" loading="lazy" decoding="async">`
+          ? `<img src="${esc(p.thumbnail)}" alt="${esc(title)}" loading="lazy" decoding="async">`
           : cover(p);
         return `
         <article class="proj glass reveal"${stagger(i)}>
