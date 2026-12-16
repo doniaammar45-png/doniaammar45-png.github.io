@@ -620,7 +620,7 @@ window.SITE_DATA = {
       "meta.description": "Donia Ammar is a digital marketing specialist and AI video creator based in Alexandria, Egypt, combining marketing strategy, social media and cinematic AI-powered video for brands in Egypt, the UAE and worldwide.",
       "skip": "Skip to content",
       "nav.home": "Home", "nav.about": "About", "nav.services": "Services", "nav.portfolio": "Portfolio",
-      "nav.cases": "Case Studies", "nav.certs": "Certifications", "nav.contact": "Contact",
+      "nav.cases": "Case Studies", "nav.certs": "Certifications", "nav.blog": "Blog", "nav.contact": "Contact",
       "nav.cv": "Download CV", "nav.menu": "Open menu", "nav.close": "Close menu",
       "lang.switch": "العربية", "lang.label": "Switch to Arabic",
 
@@ -723,7 +723,7 @@ window.SITE_DATA = {
       "meta.description": "دنيا عمّار أخصائية تسويق رقمي وصانعة فيديو بالذكاء الاصطناعي من الإسكندرية، مصر، تجمع بين الاستراتيجية التسويقية ووسائل التواصل والفيديو السينمائي للعلامات التجارية في مصر والإمارات وحول العالم.",
       "skip": "انتقل إلى المحتوى",
       "nav.home": "الرئيسية", "nav.about": "نبذة عني", "nav.services": "الخدمات", "nav.portfolio": "الأعمال",
-      "nav.cases": "دراسات الحالة", "nav.certs": "الشهادات", "nav.contact": "تواصل",
+      "nav.cases": "دراسات الحالة", "nav.certs": "الشهادات", "nav.blog": "المدونة", "nav.contact": "تواصل",
       "nav.cv": "تحميل السيرة الذاتية", "nav.menu": "فتح القائمة", "nav.close": "إغلاق القائمة",
       "lang.switch": "English", "lang.label": "التبديل إلى الإنجليزية",
 
