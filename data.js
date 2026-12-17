@@ -262,7 +262,7 @@ window.SITE_DATA = {
       duration: "0:25",
       type: "concept",
       placeholder: false,
-      thumbnail: "",
+      thumbnail: "assets/images/video-1%201.jpg",
       video: { url: "assets/videos/video-1.mp4", aspect: "9:16" }
     },
     {
@@ -276,7 +276,7 @@ window.SITE_DATA = {
       duration: "0:36",
       type: "concept",
       placeholder: false,
-      thumbnail: "",
+      thumbnail: "assets/images/video-2.jpg",
       video: { url: "assets/videos/video-2.mp4", aspect: "9:16" }
     },
     {
