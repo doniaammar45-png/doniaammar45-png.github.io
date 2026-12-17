@@ -209,6 +209,7 @@ window.SITE_DATA = {
     { id: "beauty",     label: { en: "Beauty & Skincare",   ar: "التجميل والعناية بالبشرة" } },
     { id: "healthcare", label: { en: "Healthcare",          ar: "الرعاية الصحية" } },
     { id: "automotive", label: { en: "Automotive",          ar: "السيارات" } },
+    { id: "realestate", label: { en: "Real Estate",         ar: "العقارات" } },
     { id: "social",     label: { en: "Social Media",        ar: "وسائل التواصل" } },
     { id: "campaigns",  label: { en: "Marketing Campaigns", ar: "حملات تسويقية" } }
   ],
@@ -318,6 +319,34 @@ window.SITE_DATA = {
       placeholder: false,
       thumbnail: "assets/images/video-1209.jpg",
       video: { url: "assets/videos/video-1209.mp4", aspect: "9:16" }
+    },
+    {
+      id: "compound-come-home",
+      title: { en: "Luxury Compound — Come Home to Yourself", ar: "إعلان كمبوند سكني — ارجع لنفسك" },
+      categories: ["ai", "realestate"],
+      description: { en: "A cinematic AI real estate ad that moves from the rush of the city to the calm of a private compound home.",
+                     ar: "إعلان عقاري سينمائي بالذكاء الاصطناعي ينقلك من زحمة المدينة لهدوء البيت في كمبوند خاص." },
+      details: { en: "", ar: "" },
+      tools: [],
+      duration: "0:25",
+      type: "concept",
+      placeholder: false,
+      thumbnail: "",
+      video: { url: "assets/videos/video-1.mp4", aspect: "9:16" }
+    },
+    {
+      id: "compound-exceptional-living",
+      title: { en: "Exceptional Living — Real Estate Ad", ar: "إعلان عقاري — حياة استثنائية" },
+      categories: ["ai", "realestate"],
+      description: { en: "A luxury AI real estate ad showcasing interiors and villas, ending with payment plans and a call to book a private viewing.",
+                     ar: "إعلان عقاري فاخر بالذكاء الاصطناعي يعرض التصميمات الداخلية والفيلات، وينتهي بخطط السداد ودعوة لحجز معاينة خاصة." },
+      details: { en: "", ar: "" },
+      tools: [],
+      duration: "0:36",
+      type: "concept",
+      placeholder: false,
+      thumbnail: "",
+      video: { url: "assets/videos/video-2.mp4", aspect: "9:16" }
     },
     {
       id: "coffee",
