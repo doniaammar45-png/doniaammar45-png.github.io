@@ -209,7 +209,6 @@ window.SITE_DATA = {
     { id: "beauty",     label: { en: "Beauty & Skincare",   ar: "التجميل والعناية بالبشرة" } },
     { id: "healthcare", label: { en: "Healthcare",          ar: "الرعاية الصحية" } },
     { id: "automotive", label: { en: "Automotive",          ar: "السيارات" } },
-    { id: "realestate", label: { en: "Real Estate",         ar: "العقارات" } },
     { id: "social",     label: { en: "Social Media",        ar: "وسائل التواصل" } },
     { id: "campaigns",  label: { en: "Marketing Campaigns", ar: "حملات تسويقية" } }
   ],
@@ -251,20 +250,6 @@ window.SITE_DATA = {
       placeholder: false,
       thumbnail: "https://i.ytimg.com/vi/6qOkISHkGE4/oardefault.jpg",
       video: { url: "https://youtube.com/shorts/6qOkISHkGE4", aspect: "9:16" }
-    },
-    {
-      id: "saudi-event",
-      title: { en: "Saudi Event Promo", ar: "إعلان فعالية في السعودية" },
-      categories: ["ai", "campaigns"],
-      description: { en: "A cinematic AI promo video for an event in Saudi Arabia.",
-                     ar: "فيديو ترويجي سينمائي بالذكاء الاصطناعي لفعالية في السعودية." },
-      details: { en: "", ar: "" },
-      tools: [],
-      duration: "0:30",
-      type: "concept",
-      placeholder: false,
-      thumbnail: "assets/images/saudia-event.jpg",
-      video: { url: "assets/videos/saudia-event.mp4", aspect: "9:16" }
     },
     {
       id: "chocolate-milk",
@@ -323,7 +308,7 @@ window.SITE_DATA = {
     {
       id: "compound-come-home",
       title: { en: "Luxury Compound — Come Home to Yourself", ar: "إعلان كمبوند سكني — ارجع لنفسك" },
-      categories: ["ai", "realestate"],
+      categories: ["ai"],
       description: { en: "A cinematic AI real estate ad that moves from the rush of the city to the calm of a private compound home.",
                      ar: "إعلان عقاري سينمائي بالذكاء الاصطناعي ينقلك من زحمة المدينة لهدوء البيت في كمبوند خاص." },
       details: { en: "", ar: "" },
@@ -335,9 +320,23 @@ window.SITE_DATA = {
       video: { url: "assets/videos/video-1.mp4", aspect: "9:16" }
     },
     {
+      id: "saudi-event",
+      title: { en: "Saudi Event Promo", ar: "إعلان فعالية في السعودية" },
+      categories: ["ai", "campaigns"],
+      description: { en: "A cinematic AI promo video for an event in Saudi Arabia.",
+                     ar: "فيديو ترويجي سينمائي بالذكاء الاصطناعي لفعالية في السعودية." },
+      details: { en: "", ar: "" },
+      tools: [],
+      duration: "0:30",
+      type: "concept",
+      placeholder: false,
+      thumbnail: "assets/images/saudia-event.jpg",
+      video: { url: "assets/videos/saudia-event.mp4", aspect: "9:16" }
+    },
+    {
       id: "compound-exceptional-living",
       title: { en: "Exceptional Living — Real Estate Ad", ar: "إعلان عقاري — حياة استثنائية" },
-      categories: ["ai", "realestate"],
+      categories: ["ai"],
       description: { en: "A luxury AI real estate ad showcasing interiors and villas, ending with payment plans and a call to book a private viewing.",
                      ar: "إعلان عقاري فاخر بالذكاء الاصطناعي يعرض التصميمات الداخلية والفيلات، وينتهي بخطط السداد ودعوة لحجز معاينة خاصة." },
       details: { en: "", ar: "" },
