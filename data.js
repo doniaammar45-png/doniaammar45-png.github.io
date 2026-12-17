@@ -97,8 +97,8 @@ window.SITE_DATA = {
       title: { en: "Digital Marketing Certificate", ar: "شهادة التسويق الرقمي" },
       org:   { en: "ESLSCA Business School", ar: "مدرسة إسلسكا لإدارة الأعمال" },
       type: "certificate",
-      status: "to-confirm",
-      year: ""
+      status: "completed",
+      year: "2026"
     },
     {
       title: { en: "Digital Marketing Certificate", ar: "شهادة التسويق الرقمي" },
@@ -500,7 +500,7 @@ window.SITE_DATA = {
       name: { en: "Google Digital Marketing & E-commerce Professional Certificate", ar: "شهادة جوجل الاحترافية في التسويق الرقمي والتجارة الإلكترونية" } },
     { issuer: "meta", logo: "", status: "to-confirm", issueDate: "", credentialUrl: "", file: "",
       name: { en: "Meta Social Media Marketing Professional Certificate", ar: "شهادة ميتا الاحترافية في التسويق عبر وسائل التواصل" } },
-    { issuer: "eslsca", logo: "", status: "to-confirm", issueDate: "", credentialUrl: "", file: "",
+    { issuer: "eslsca", logo: "", status: "completed", issueDate: "December 2026", credentialUrl: "", file: "assets/certificates/ESLESCA%20CERTIFICATE.pdf",
       name: { en: "Digital Marketing Certificate", ar: "شهادة التسويق الرقمي" } },
     { issuer: "auc", logo: "", status: "to-confirm", issueDate: "", credentialUrl: "", file: "",
       name: { en: "Digital Marketing Certificate", ar: "شهادة التسويق الرقمي" } },
