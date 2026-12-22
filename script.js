@@ -251,13 +251,7 @@
     });
     document.addEventListener("click", (e) => {
       const a = e.target.closest(".js-cv");
-      if (!a) return;
-      if (cv.available && has(cv.path)) {
-        if (!e.defaultPrevented && a.hasAttribute("download")) {
-          portfolioEvent("cv_download", { file_name: cv.path.split("/").pop(), file_extension: "pdf" });
-        }
-        return;
-      }
+      if (!a || (cv.available && has(cv.path))) return;
       e.preventDefault();
       toast(t("toast.cvSoon"));
     });
