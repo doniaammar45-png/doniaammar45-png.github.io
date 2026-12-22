@@ -533,7 +533,7 @@ window.SITE_DATA = {
   ui: {
     en: {
       "meta.title": "Donia Ammar — Digital Marketing Specialist & AI Video Creator",
-      "meta.description": "Donia Ammar is a digital marketing specialist and AI video creator based in Alexandria, Egypt, combining marketing strategy, social media and cinematic AI-powered video for brands in Egypt, the UAE and worldwide.",
+      "meta.description": "Explore Donia Ammar’s AI video ads, Meta and Google Ads services, and social media work. Based in Alexandria, Egypt, available for remote projects in the UAE.",
       "skip": "Skip to content",
       "nav.home": "Home", "nav.about": "About", "nav.services": "Services", "nav.portfolio": "Portfolio",
       "nav.cases": "Case Studies", "nav.certs": "Certifications", "nav.blog": "Blog", "nav.contact": "Contact",
@@ -543,7 +543,7 @@ window.SITE_DATA = {
       "hero.name": "DONIA AMMAR",
       "hero.title": "Digital Marketing Specialist & AI Video Creator",
       "hero.tagline": "Where Marketing Strategy Meets Cinematic Creativity.",
-      "hero.desc": "I combine data-driven marketing strategies, creative storytelling, and AI-powered video production to help brands build meaningful connections, increase visibility, and achieve measurable business results.",
+      "hero.desc": "I plan Meta and Google Ads campaigns and create AI video ads. Explore my work for real estate, food and healthcare, from the first idea to the final cut.",
       "hero.now": "Working as",
       "hero.work": "Explore My Work", "hero.hire": "Hire Me", "hero.cv": "Download CV",
       "hero.location": "Alexandria, Egypt · Egypt, UAE & remote worldwide",
@@ -562,12 +562,12 @@ window.SITE_DATA = {
       "status.completed": "Completed", "status.in-progress": "In progress", "status.to-confirm": "Status to be confirmed",
 
       "services.kicker": "Services",
-      "services.title": "Strategy, ads and cinematic content — under one roof.",
-      "services.intro": "From the first market research document to the final 15-second cut, every piece is planned to move a business goal.",
+      "services.title": "Digital marketing and AI video services",
+      "services.intro": "Choose the support you need, from social media management and paid ads to video production and campaign reporting.",
 
       "portfolio.kicker": "Portfolio",
-      "portfolio.title": "Selected work",
-      "portfolio.intro": "Cinematic AI commercials, product ads and campaign creative. Each project is labelled as a concept or client project.",
+      "portfolio.title": "AI video ads and commercial projects",
+      "portfolio.intro": "Watch real estate ads, product videos and short promos. Each project is marked as client work or a creative concept.",
       "portfolio.filter": "Filter projects",
       "portfolio.play": "Play video", "portfolio.view": "View project",
       "portfolio.concept": "Concept Project", "portfolio.client": "Client Project",
@@ -578,7 +578,7 @@ window.SITE_DATA = {
       "portfolio.count": "projects",
 
       "cases.kicker": "Case studies",
-      "cases.title": "How I think, not just what I make.",
+      "cases.title": "Digital marketing case studies",
       "cases.intro": "Strategy work, clearly labelled: real campaigns, proposed strategies and conceptual projects are never mixed up.",
       "cases.actual": "Real campaign", "cases.proposed": "Proposed strategy", "cases.concept": "Conceptual project",
       "cases.draft": "Draft — being written",
@@ -606,14 +606,14 @@ window.SITE_DATA = {
       "tools.skills": "Skill areas",
 
       "certs.kicker": "Certifications",
-      "certs.title": "Learning, verified.",
+      "certs.title": "Marketing certifications",
       "certs.intro": "Certificates are marked completed only once they are confirmed.",
       "certs.all": "All", "certs.issued": "Issued", "certs.view": "View Certificate",
       "certs.credential": "Verify credential", "certs.fileSoon": "Certificate file coming soon",
       "certs.dateTbc": "Date to be added",
 
       "contact.kicker": "Contact",
-      "contact.title": "Let's Create Something Extraordinary.",
+      "contact.title": "Discuss your marketing project",
       "contact.intro": "Tell me about your brand, your goal and your timeline. I reply to every message.",
       "contact.whatsapp": "Chat on WhatsApp", "contact.email": "Send an email",
       "contact.notSet": "Not added yet",
@@ -636,7 +636,7 @@ window.SITE_DATA = {
 
     ar: {
       "meta.title": "دنيا عمّار — أخصائية تسويق رقمي وصانعة فيديو بالذكاء الاصطناعي",
-      "meta.description": "دنيا عمّار أخصائية تسويق رقمي وصانعة فيديو بالذكاء الاصطناعي من الإسكندرية، مصر، تجمع بين الاستراتيجية التسويقية ووسائل التواصل والفيديو السينمائي للعلامات التجارية في مصر والإمارات وحول العالم.",
+      "meta.description": "شاهد نماذج إعلانات الفيديو بالذكاء الاصطناعي وأعمال دنيا عمّار في إدارة السوشيال ميديا وحملات ميتا وجوجل. متاحة للعمل من الإسكندرية وعن بُعد في مصر والإمارات.",
       "skip": "انتقل إلى المحتوى",
       "nav.home": "الرئيسية", "nav.about": "نبذة عني", "nav.services": "الخدمات", "nav.portfolio": "الأعمال",
       "nav.cases": "دراسات الحالة", "nav.certs": "الشهادات", "nav.blog": "المدونة", "nav.contact": "تواصل",
@@ -646,7 +646,7 @@ window.SITE_DATA = {
       "hero.name": "دنيا عمّار",
       "hero.title": "أخصائية تسويق رقمي وصانعة فيديو بالذكاء الاصطناعي",
       "hero.tagline": "حيث تلتقي استراتيجية التسويق بالإبداع السينمائي.",
-      "hero.desc": "أجمع بين استراتيجيات التسويق المبنية على البيانات، والسرد القصصي الإبداعي، وإنتاج الفيديو بالذكاء الاصطناعي، لأساعد العلامات التجارية على بناء علاقات حقيقية مع جمهورها، وزيادة حضورها، وتحقيق نتائج أعمال قابلة للقياس.",
+      "hero.desc": "بخطط لحملات ميتا وجوجل وبنتج إعلانات فيديو بالذكاء الاصطناعي. شوف نماذج أعمالي في العقارات والأغذية والعيادات، من الفكرة لحد المونتاج.",
       "hero.now": "أعمل كـ",
       "hero.work": "استكشف أعمالي", "hero.hire": "تعاون معي", "hero.cv": "تحميل السيرة الذاتية",
       "hero.location": "الإسكندرية، مصر · مصر والإمارات والعمل عن بُعد",
@@ -665,12 +665,12 @@ window.SITE_DATA = {
       "status.completed": "مكتملة", "status.in-progress": "قيد الدراسة", "status.to-confirm": "الحالة قيد التأكيد",
 
       "services.kicker": "الخدمات",
-      "services.title": "استراتيجية وإعلانات ومحتوى سينمائي — في مكان واحد.",
-      "services.intro": "من أول دراسة للسوق حتى آخر مقطع مدته 15 ثانية، كل عنصر مخطط ليخدم هدفاً حقيقياً للعمل.",
+      "services.title": "خدمات التسويق الرقمي وإنتاج الفيديو بالذكاء الاصطناعي",
+      "services.intro": "اختار الخدمة المناسبة لمشروعك، من إدارة صفحات السوشيال ميديا والإعلانات الممولة لإنتاج الفيديو وتحليل نتائج الحملات.",
 
       "portfolio.kicker": "الأعمال",
-      "portfolio.title": "أعمال مختارة",
-      "portfolio.intro": "إعلانات سينمائية بالذكاء الاصطناعي، وإعلانات منتجات، وتصاميم حملات. كل مشروع موضّح إن كان فكرة ذاتية أو مشروعاً لعميل.",
+      "portfolio.title": "نماذج إعلانات الفيديو بالذكاء الاصطناعي",
+      "portfolio.intro": "شوف إعلانات عقارية وفيديوهات منتجات ومقاطع ترويجية قصيرة. كل مشروع موضّح إذا كان لعميل أو نموذجًا إبداعيًا.",
       "portfolio.filter": "تصفية المشاريع",
       "portfolio.play": "تشغيل الفيديو", "portfolio.view": "عرض المشروع",
       "portfolio.concept": "مشروع فكرة", "portfolio.client": "مشروع لعميل",
@@ -681,7 +681,7 @@ window.SITE_DATA = {
       "portfolio.count": "مشاريع",
 
       "cases.kicker": "دراسات الحالة",
-      "cases.title": "طريقة تفكيري، لا ما أصنعه فقط.",
+      "cases.title": "دراسات حالة في التسويق الرقمي",
       "cases.intro": "أعمال استراتيجية بتصنيف واضح: الحملات الحقيقية والاستراتيجيات المقترحة والمشاريع المفاهيمية لا تختلط أبداً.",
       "cases.actual": "حملة حقيقية", "cases.proposed": "استراتيجية مقترحة", "cases.concept": "مشروع مفاهيمي",
       "cases.draft": "مسودة — قيد الكتابة",
@@ -709,14 +709,14 @@ window.SITE_DATA = {
       "tools.skills": "مجالات المهارات",
 
       "certs.kicker": "الشهادات",
-      "certs.title": "تعلّم موثّق.",
+      "certs.title": "شهادات التسويق الرقمي",
       "certs.intro": "لا تُوصف الشهادة بأنها مكتملة إلا بعد التأكد منها.",
       "certs.all": "الكل", "certs.issued": "تاريخ الإصدار", "certs.view": "عرض الشهادة",
       "certs.credential": "التحقق من الشهادة", "certs.fileSoon": "ملف الشهادة قريباً",
       "certs.dateTbc": "سيُضاف التاريخ",
 
       "contact.kicker": "تواصل",
-      "contact.title": "لنصنع شيئاً استثنائياً معاً.",
+      "contact.title": "خلّينا نتكلم عن مشروعك",
       "contact.intro": "أخبرني عن علامتك التجارية وهدفك وجدولك الزمني. أرد على كل رسالة.",
       "contact.whatsapp": "تحدث عبر واتساب", "contact.email": "أرسل بريداً إلكترونياً",
       "contact.notSet": "لم يُضف بعد",
