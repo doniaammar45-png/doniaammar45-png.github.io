@@ -363,22 +363,81 @@ window.SITE_DATA = {
     {
       id: "bright-reasons",
       title: { en: "Bright Reasons", ar: "برايت ريزنز" },
-      subtitle: { en: "Digital marketing strategy & social media management", ar: "استراتيجية تسويق رقمي وإدارة وسائل التواصل" },
+      subtitle: { en: "Meta Ads · Campaign setup and performance review", ar: "إعداد حملات ميتا وتحليل الأداء" },
       label: "actual",
-      draft: true,
+      draft: false,
       scope: {
-        en: ["Digital marketing strategy", "Brand positioning", "Content planning", "Social media management", "Meta Ads campaign structure", "Awareness campaigns", "Video campaigns", "WhatsApp messaging campaigns", "Campaign performance analysis"],
-        ar: ["استراتيجية التسويق الرقمي", "تموضع العلامة التجارية", "تخطيط المحتوى", "إدارة وسائل التواصل", "هيكلة حملات إعلانات ميتا", "حملات التوعية", "حملات الفيديو", "حملات رسائل واتساب", "تحليل أداء الحملات"]
+        en: ["Digital marketing strategy", "Brand positioning", "Content planning", "Social media management", "Meta Ads campaign structure", "Awareness campaigns", "Video campaigns", "Messaging campaigns", "Campaign performance analysis"],
+        ar: ["استراتيجية التسويق الرقمي", "تموضع العلامة التجارية", "تخطيط المحتوى", "إدارة وسائل التواصل", "هيكلة حملات إعلانات ميتا", "حملات التوعية", "حملات الفيديو", "حملات الرسائل", "تحليل أداء الحملات"]
       },
       sections: {
-        overview:       { en: [], ar: [] },
-        challenge:      { en: [], ar: [] },
-        objectives:     { en: [], ar: [] },
-        strategy:       { en: [], ar: [] },
-        implementation: { en: [], ar: [] },
-        results:        { en: [], ar: [] },
-        learnings:      { en: [], ar: [] }
-      },
+  "overview": {
+    "en": [
+      "I set up three Meta campaigns for Bright Reasons, a marketing service for small businesses in Egypt. This review covers 4 December 2026 only."
+    ],
+    "ar": [
+      "أعددت ثلاث حملات على ميتا لخدمات برايت ريزنز لأصحاب المشروعات الصغيرة في مصر. التحليل ليوم ٤ ديسمبر ٢٠٢٦ فقط."
+    ]
+  },
+  "challenge": {
+    "en": [
+      "The campaigns had different goals. I needed to separate low-cost exposure from evidence that someone wanted to start a conversation."
+    ],
+    "ar": [
+      "كان المطلوب معرفة تكلفة الوصول والمشاهدة، ثم تقييم قدرة حملة الرسائل على بدء محادثات مع أصحاب المشروعات."
+    ]
+  },
+  "objectives": {
+    "en": [
+      "Measure reach, ThruPlays and messaging conversations separately. A conversation alone does not establish a qualified lead or a sale."
+    ],
+    "ar": [
+      "قياس الوصول ومشاهدات ThruPlay والمحادثات كلٌّ على حدة. بدء محادثة وحده لا يثبت وجود عميل مؤهل أو عملية بيع."
+    ]
+  },
+  "strategy": {
+    "en": [
+      "I assigned each campaign a primary measure and a daily budget. I compared morning and evening snapshots using the same date filter in Meta Ads Manager."
+    ],
+    "ar": [
+      "حددت لكل حملة مقياسًا أساسيًا وميزانية يومية، وقارنت نتائج الصباح والمساء باستخدام فلتر اليوم نفسه في مدير إعلانات ميتا."
+    ]
+  },
+  "implementation": {
+    "en": [
+      "Awareness · One ad set and one ad. Daily budget EGP 200.",
+      "Video views · One ad set with two video ads. Daily budget EGP 200.",
+      "Messages · Automatic messaging destination. Daily budget EGP 300."
+    ],
+    "ar": [
+      "الوعي · مجموعة إعلانية واحدة وإعلان واحد بميزانية يومية ٢٠٠ جنيه.",
+      "مشاهدات الفيديو · مجموعة إعلانية تضم إعلانَي فيديو بميزانية يومية ٢٠٠ جنيه.",
+      "الرسائل · اختيار تلقائي لوجهة المراسلة بميزانية يومية ٣٠٠ جنيه."
+    ]
+  },
+  "results": {
+    "en": [
+      "Awareness reached 45,044 people for EGP 194.57, or EGP 4.32 per 1,000 people reached.",
+      "Video ads generated 2,620 ThruPlays for EGP 195.68, about EGP 0.075 each.",
+      "Messages went from 0 conversations in the morning to 1 at the last check. Spend and cost per conversation were both EGP 211.62.",
+      "Total spend across all three campaigns was EGP 601.87 on 4 December 2026."
+    ],
+    "ar": [
+      "الوعي · وصل الإعلان إلى ٤٥٬٠٤٤ شخصًا بإنفاق ١٩٤٫٥٧ جنيه، بتكلفة ٤٫٣٢ جنيه لكل ألف شخص تم الوصول إليهم.",
+      "الفيديو · ٢٬٦٢٠ مشاهدة ThruPlay بإنفاق ١٩٥٫٦٨ جنيه، أي نحو ٠٫٠٧٥ جنيه للمشاهدة.",
+      "الرسائل · صفر محادثات صباحًا ومحادثة واحدة في آخر متابعة. بلغ الإنفاق ٢١١٫٦٢ جنيه وتكلفة المحادثة ٢١١٫٦٢ جنيه.",
+      "إجمالي الإنفاق على الحملات الثلاث يوم ٤ ديسمبر ٢٠٢٦ بلغ ٦٠١٫٨٧ جنيه."
+    ]
+  },
+  "learnings": {
+    "en": [
+      "Between evening checks, another EGP 58.76 went to Messages without a second conversation. My recommendation was to pause spending and test two openings with the same audience, offer and budget. I would compare cost per qualified conversation before scaling."
+    ],
+    "ar": [
+      "زاد إنفاق الرسائل ٥٨٫٧٦ جنيه بين متابعتين مساءً من غير محادثة ثانية. أوصيت بإيقاف الإنفاق مؤقتًا واختبار افتتاحيتين للإعلان مع تثبيت الجمهور والعرض والميزانية، ثم مقارنة تكلفة المحادثة المؤهلة قبل زيادة الإنفاق."
+    ]
+  }
+},
       images: [],      // e.g. ["assets/case-studies/bright-reasons-1.jpg"]
       pdf: ""          // e.g. "assets/case-studies/bright-reasons.pdf"
     },
@@ -435,22 +494,64 @@ window.SITE_DATA = {
      Example: { key: "ctr", value: 2.4, format: "percent" }
      ------------------------------------------------------------------------ */
   dashboard: {
-    source: { en: "", ar: "" },   // e.g. "Bright Reasons — Meta Ads, Jan–Mar 2026"
+    source: { en: "Bright Reasons · Meta Ads Manager · 4 December 2026 · Last check of the day", ar: "برايت ريزنز · مدير إعلانات ميتا · آخر متابعة يوم ٤ ديسمبر ٢٠٢٦" },
     currency: "EGP",
     metrics: [
-      { key: "reach",       label: { en: "Reach",            ar: "الوصول" },              value: null, format: "number" },
-      { key: "impressions", label: { en: "Impressions",      ar: "مرات الظهور" },          value: null, format: "number" },
-      { key: "ctr",         label: { en: "CTR",              ar: "نسبة النقر" },           value: null, format: "percent" },
-      { key: "cpc",         label: { en: "CPC",              ar: "تكلفة النقرة" },         value: null, format: "currency" },
-      { key: "cpm",         label: { en: "CPM",              ar: "تكلفة الألف ظهور" },     value: null, format: "currency" },
-      { key: "engagement",  label: { en: "Engagement",       ar: "التفاعل" },              value: null, format: "number" },
-      { key: "videoViews",  label: { en: "Video Views",      ar: "مشاهدات الفيديو" },      value: null, format: "number" },
-      { key: "leads",       label: { en: "Leads",            ar: "العملاء المحتملون" },     value: null, format: "number" },
-      { key: "cpl",         label: { en: "Cost per Lead",    ar: "تكلفة العميل المحتمل" },  value: null, format: "currency" },
-      { key: "cvr",         label: { en: "Conversion Rate",  ar: "معدل التحويل" },         value: null, format: "percent" },
-      { key: "roas",        label: { en: "ROAS",             ar: "العائد على الإنفاق الإعلاني" }, value: null, format: "number", suffix: "x" },
-      { key: "spend",       label: { en: "Advertising Spend", ar: "الإنفاق الإعلاني" },     value: null, format: "currency" }
-    ],
+  {
+    "key": "reach",
+    "label": {
+      "en": "Awareness reach",
+      "ar": "الوصول في حملة الوعي"
+    },
+    "value": 45044,
+    "format": "number"
+  },
+  {
+    "key": "thruplays",
+    "label": {
+      "en": "Video ThruPlays",
+      "ar": "مشاهدات ThruPlay"
+    },
+    "value": 2620,
+    "format": "number"
+  },
+  {
+    "key": "conversations",
+    "label": {
+      "en": "Messaging conversations",
+      "ar": "المحادثات التي بدأت"
+    },
+    "value": 1,
+    "format": "number"
+  },
+  {
+    "key": "costPerConversation",
+    "label": {
+      "en": "Cost per conversation",
+      "ar": "تكلفة المحادثة الواحدة"
+    },
+    "value": 211.62,
+    "format": "currency"
+  },
+  {
+    "key": "messageSpend",
+    "label": {
+      "en": "Messages spend",
+      "ar": "إنفاق حملة الرسائل"
+    },
+    "value": 211.62,
+    "format": "currency"
+  },
+  {
+    "key": "spend",
+    "label": {
+      "en": "Total spend · 3 campaigns",
+      "ar": "إجمالي إنفاق الحملات الثلاث"
+    },
+    "value": 601.87,
+    "format": "currency"
+  }
+],
     // Optional bar chart. Add real values to show it, e.g.
     // chart: { title: {en:"Reach by month", ar:"الوصول شهرياً"},
     //          labels: ["Jan","Feb","Mar"], values: [12000, 18500, 24100] }
@@ -593,8 +694,8 @@ window.SITE_DATA = {
       "cases.resultsNote": "Only verified results are published here.",
 
       "dash.kicker": "Results",
-      "dash.title": "Campaign performance",
-      "dash.intro": "Real numbers only. Metrics appear here as verified campaign data is added.",
+      "dash.title": "Bright Reasons | Meta Ads",
+      "dash.intro": "4 December 2026 · One day of activity. The Messages campaign generated one conversation, so its spend equals its cost per conversation.",
       "dash.na": "Data not available",
       "dash.empty": "No campaign results have been published yet.",
       "dash.source": "Source",
@@ -696,8 +797,8 @@ window.SITE_DATA = {
       "cases.resultsNote": "تُنشر هنا النتائج الموثقة فقط.",
 
       "dash.kicker": "النتائج",
-      "dash.title": "أداء الحملات",
-      "dash.intro": "أرقام حقيقية فقط. تظهر المؤشرات هنا عند إضافة بيانات حملات موثقة.",
+      "dash.title": "برايت ريزنز | حملات ميتا",
+      "dash.intro": "نتائج يوم ٤ ديسمبر ٢٠٢٦ فقط. سجلت حملة الرسائل محادثة واحدة، لذلك تساوت تكلفة المحادثة مع إجمالي إنفاق حملة الرسائل.",
       "dash.na": "البيانات غير متوفرة",
       "dash.empty": "لم تُنشر نتائج حملات بعد.",
       "dash.source": "المصدر",
