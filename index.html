@@ -104,6 +104,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .reading-links { margin-top: 2.5rem; padding-block: 1.3rem; border-block: 1px solid #c9a45c44; font-family: Cairo, sans-serif; }
     .reading-links > a { display: inline-block; padding-block: .45rem; margin-inline-end: 1.5rem; color: #e8d5b0; text-decoration: underline; text-underline-offset: .32em; }
     .reading-links a:hover, .reading-links a:focus-visible { color: white; }
+
+    .work-routes {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin:0 0 30px}
+    .work-routes a,.dental-feature {border:1px solid #c9a45c55;border-radius:16px;background:#191711;padding:18px}
+    .work-routes a {color:#f3d39a;font-size:1.06rem;font-weight:600}
+    .work-routes a:hover,.work-routes a:focus-visible {background:#382c1c}
+    .work-routes span {display:block;font:normal 16px/1.8 Cairo,sans-serif;color:#e1dbcf}
+    .dental-feature {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:center;gap:24px;margin:0 0 26px}
+    .dental-feature img {width:100%;height:auto;border-radius:10px;display:block}
+    .dental-feature p {margin:12px 0;line-height:1.7}
+    .dental-feature p[lang=ar] {font-family:Cairo,sans-serif}
+    .dental-links {display:flex;gap:18px;flex-wrap:wrap;align-items:center;color:#ebcd91}
   </style>
 </head>
 <body>
@@ -252,6 +263,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <h2 class="h2" id="portfolioTitle" data-i18n="portfolio.title">AI video ads and commercial projects</h2>
           <p class="sec-intro" data-i18n="portfolio.intro">Watch real estate ads, product videos and short promos. Each project is marked as client work or a creative concept.</p>
         </header>
+
+        <nav class="work-routes" aria-label="Video services">
+          <a href="/ai-video-ads/">AI video ads <span lang="ar">إعلانات الفيديو</span></a>
+          <a href="/real-estate-video-ads/">Real estate <span lang="ar">العقارات</span></a>
+          <a href="/product-video-ads/">Products <span lang="ar">المنتجات</span></a>
+          <a href="/medical-video-ads/">Dental clinics <span lang="ar">عيادات الأسنان</span></a>
+        </nav>
         <div class="filters" id="projectFilters" role="group" data-i18n-aria="portfolio.filter" aria-label="Filter projects"></div>
         <p class="filters__count" id="projectCount" aria-live="polite"></p>
         <div class="projects" id="projectGrid">
@@ -276,6 +294,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <h2 class="h2" id="casesTitle" data-i18n="cases.title">Digital marketing case studies</h2>
           <p class="sec-intro" data-i18n="cases.intro">Strategy work, clearly labelled: real campaigns, proposed strategies and conceptual projects are never mixed up.</p>
         </header>
+
+        <article class="dental-feature">
+          <a href="/medical-video-ads/#report" aria-label="Read the dental clinic SEO and content study"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/f38f23259725715.6b19ce9e6e350.png" alt="Dental clinic SEO and content study by Donia Ammar" loading="lazy" referrerpolicy="no-referrer" width="1400" height="900"></a>
+          <div>
+            <p class="kicker">DUBAI · CONCEPT PROJECT</p>
+            <h3 class="h3">Dental Clinic SEO &amp; Content Case Study</h3>
+            <p>From an Arabic Reel to a consultation page. Explore the search question, proposed copy and measurement plan.</p>
+            <p dir="rtl" lang="ar">أزرع ولا أركّب؟ دراسة من ٥ صفحات عن تحويل سؤال المريض لفكرة ريل وصفحة خدمة وخطة قياس لعيادة في دبي.</p>
+            <div class="dental-links"><a class="btn btn--primary" href="/medical-video-ads/#report">Read study · اقرأ التقرير</a><a href="https://www.behance.net/gallery/259725715/Dental-Clinic-SEO-Content-Case-Study" target="_blank" rel="noopener">Behance ↗</a></div>
+          </div>
+        </article>
         <div class="cases" id="caseGrid"></div>
       </div>
     </section>
@@ -381,6 +410,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <p class="footer__copy">© <span id="year"></span> Donia Ammar. <span data-i18n="footer.rights">All rights reserved.</span></p>
       <a class="footer__top" href="#home" data-i18n="footer.top">Back to top</a>
     </div>
+    <div class="wrap" style="padding-bottom:24px"><a href="https://www.behance.net/eea6d81e" rel="me noopener" target="_blank">Donia Ammar on Behance ↗</a></div>
   </footer>
 
   <!-- floating WhatsApp -->
@@ -401,5 +431,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const id = new URLSearchParams(location.search).get("watch");
+      if (!id) return;
+      const play = Array.from(document.querySelectorAll("button.proj__media[data-project]"))
+        .find(button => button.dataset.project === id);
+      if (play) {
+        history.replaceState(null, "", "/#portfolio");
+        play.click();
+      }
+    });
+  </script>
 </body>
 </html>
