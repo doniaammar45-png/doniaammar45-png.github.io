@@ -556,8 +556,8 @@
   function fmtMetric(m, v) {
     const cur = (D.dashboard && D.dashboard.currency) || "";
     if (m.format === "percent") return nf(v, 2) + "%";
-    if (m.format === "currency") return `${cur} ${nf(v, v < 100 ? 2 : 0)}`.trim();
-    return nf(v, v < 100 ? 2 : 0) + (m.suffix || "");
+    if (m.format === "currency") return `${cur} ${nf(v, 2)}`.trim();
+    return nf(v, Number.isInteger(m.value) ? 0 : 2) + (m.suffix || "");
   }
   function renderDashboard() {
     const box = $("#dashboard");
