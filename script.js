@@ -251,7 +251,13 @@
     });
     document.addEventListener("click", (e) => {
       const a = e.target.closest(".js-cv");
-      if (!a || (cv.available && has(cv.path))) return;
+      if (!a) return;
+      if (cv.available && has(cv.path)) {
+        if (!e.defaultPrevented && a.hasAttribute("download")) {
+          portfolioEvent("cv_download", { file_name: cv.path.split("/").pop(), file_extension: "pdf" });
+        }
+        return;
+      }
       e.preventDefault();
       toast(t("toast.cvSoon"));
     });
@@ -372,11 +378,78 @@
     if (!has(url)) return null;
     const u = String(url).trim();
     let m = u.match(/(?:youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/|v\/)|youtu\.be\/)([\w-]{11})/i);
-    if (m) return { kind: "iframe", src: `https://www.youtube-nocookie.com/embed/${m[1]}?rel=0&modestbranding=1&playsinline=1`, short: /shorts\//i.test(u) };
+    if (m) return { kind: "iframe", src: `https://www.youtube-nocookie.com/embed/${m[1]}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`, short: /shorts\//i.test(u) };
     m = u.match(/vimeo\.com\/(?:video\/|channels\/[\w-]+\/|groups\/[\w-]+\/videos\/)?(\d+)(?:\/([\da-f]+))?/i);
     if (m) return { kind: "iframe", src: `https://player.vimeo.com/video/${m[1]}?dnt=1${m[2] ? "&h=" + m[2] : ""}` };
     if (/\.(mp4|webm|m4v|mov)(\?|#|$)/i.test(u)) return { kind: "file", src: u };
     return null;
+  }
+
+  // Route custom events through the existing Google tag. No second page_view.
+  function portfolioEvent(name, fields) {
+    function queue() { (window.dataLayer = window.dataLayer || []).push(arguments); }
+    queue("event", name, { ...fields, send_to: "G-44KNB6RKQZ" });
+  }
+
+  let youtubeReady;
+  function youtubeAPI() {
+    if (window.YT && window.YT.Player) return Promise.resolve(window.YT);
+    if (!youtubeReady) {
+      youtubeReady = new Promise((resolve, reject) => {
+        const previous = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = () => {
+          resolve(window.YT);
+          if (typeof previous === "function") previous();
+        };
+        const script = document.createElement("script");
+        script.src = "https://www.youtube.com/iframe_api";
+        script.onerror = () => { youtubeReady = null; script.remove(); reject(); };
+        document.head.appendChild(script);
+      });
+    }
+    return youtubeReady;
+  }
+
+  let activePlayer = null;
+  function measureProject(p) {
+    const video = modalBody.querySelector(".player__frame video");
+    const frame = modalBody.querySelector('.player__frame iframe[src^="https://www.youtube-nocookie.com/"]');
+    const element = video || frame;
+    if (!element) return;
+    const info = {
+      video_title: (p.title.en || L(p.title)).slice(0, 100),
+      video_provider: video ? "html5" : "youtube",
+      project_id: p.id
+    };
+    // Pause/resume is one play. A replay after the end counts again.
+    let started = false;
+    function start() {
+      if (started || !element.isConnected) return;
+      started = true;
+      portfolioEvent("portfolio_video_start", info);
+    }
+    function end() {
+      if (!started || !element.isConnected) return;
+      started = false;
+      portfolioEvent("portfolio_video_end", info);
+    }
+    if (video) {
+      video.addEventListener("playing", start);
+      video.addEventListener("ended", end);
+    } else {
+      youtubeAPI().then((YT) => {
+        if (!frame.isConnected) return;
+        activePlayer = new YT.Player(frame, {
+          host: "https://www.youtube-nocookie.com",
+          events: {
+            onStateChange(e) {
+              if (e.data === YT.PlayerState.PLAYING) start();
+              if (e.data === YT.PlayerState.ENDED) end();
+            }
+          }
+        });
+      }).catch(() => { /* Keep the embedded player usable when the API is blocked. */ });
+    }
   }
 
   function openProject(id, opener) {
@@ -412,6 +485,7 @@
         </div>
       </div>`;
     openModal(html, opener);
+    measureProject(p);
     // Local video: use its real proportions
     const vid = $("#modalBody video");
     if (vid) vid.addEventListener("loadedmetadata", () => {
@@ -742,6 +816,10 @@
   function closeModal() {
     if (modal.hidden) return;
     modal.hidden = true;
+    if (activePlayer) {
+      try { activePlayer.destroy(); } catch (_) { /* Already removed. */ }
+      activePlayer = null;
+    }
     modalBody.innerHTML = ""; // stops any playing video
     document.documentElement.style.overflow = $("#nav").classList.contains("is-open") ? "hidden" : "";
     if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
