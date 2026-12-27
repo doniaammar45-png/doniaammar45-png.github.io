@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://doniaammar45-png.github.io/sitemap.xml
+Sitemap: https://doniaammar.com/sitemap.xml
