@@ -385,6 +385,16 @@
     queue("event", name, { ...fields, send_to: "G-44KNB6RKQZ" });
   }
 
+  // Contact clicks: only the channel and position are sent, never message text.
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    const h = a.href;
+    const method = /^https:\/\/wa\.me\//.test(h) ? "whatsapp" : /^mailto:/.test(h) ? "email" : "";
+    if (!method) return;
+    portfolioEvent("contact_click", { method, placement: a.id === "waFloat" ? "floating" : a.closest("#formStatus") ? "form" : "contact" });
+  });
+
   let youtubeReady;
   function youtubeAPI() {
     if (window.YT && window.YT.Player) return Promise.resolve(window.YT);
@@ -497,7 +507,7 @@
      ========================================================================== */
   const SECTIONS = ["overview", "challenge", "objectives", "strategy", "implementation", "results", "learnings"];
   function renderCases() {
-    $("#caseGrid").innerHTML = (D.caseStudies || []).map((c, i) => `
+    $("#caseGrid").innerHTML = (D.caseStudies || []).filter((c) => !c.draft).map((c, i) => `
       <article class="case glass reveal"${stagger(i)}>
         <span class="case__num" dir="ltr">${String(i + 1).padStart(2, "0")}</span>
         <div class="case__labels">
@@ -694,9 +704,8 @@
     $("#contactQuick").innerHTML = q.join("");
 
     const socials = [["linkedin", "LinkedIn"], ["behance", "Behance"], ["facebook", "Facebook"], ["instagram", "Instagram"]];
-    $("#socialList").innerHTML = socials.map(([k, n]) => has(ct[k])
-      ? `<li><a href="${esc(ct[k])}" target="_blank" rel="noopener me">${n}</a></li>`
-      : `<li><span title="${esc(t("contact.notSet"))}">${n} · ${esc(t("contact.notSet"))}</span></li>`).join("");
+    $("#socialList").innerHTML = socials.filter(([k]) => has(ct[k]))
+      .map(([k, n]) => `<li><a href="${esc(ct[k])}" target="_blank" rel="noopener me">${n}</a></li>`).join("");
 
     const fl = $("#waFloat");
     fl.setAttribute("aria-label", t("contact.whatsapp"));

@@ -21,7 +21,7 @@ window.SITE_DATA = {
 
     // Your live website address after deploying (used for sharing links).
     // Example: "https://doniaammar.github.io/portfolio/"
-    siteUrl: "",
+    siteUrl: "https://doniaammar.com/",
 
     // Contact form — create a free form at https://formspree.io and paste the
     // endpoint here, e.g. "https://formspree.io/f/abcdwxyz".
@@ -64,7 +64,7 @@ window.SITE_DATA = {
     },
     email: "doniaammar61@yahoo.com",          // e.g. "hello@doniaammar.com"
     linkedin: "https://www.linkedin.com/in/donia-ammar-3373a4222/",       // full URL, e.g. "https://www.linkedin.com/in/your-name"
-    behance: "",        // full URL
+    behance: "https://www.behance.net/eea6d81e",        // full URL
     facebook: "",       // full URL
     instagram: ""       // full URL
   },
@@ -354,7 +354,7 @@ window.SITE_DATA = {
      label: "actual"   → real campaign with real, verifiable results
             "proposed" → a strategy you proposed (not yet executed / no results)
             "concept"  → a self-initiated or study project
-     draft: true shows a "Draft" badge until you've finished writing it.
+     draft: true hides the case study from the site until you've finished writing it.
      Each section is a list of short paragraphs or bullet points.
      An empty list [] shows "To be added".
      NEVER add results you can't verify.
@@ -725,8 +725,8 @@ window.SITE_DATA = {
       "form.submit": "Send message", "form.sending": "Sending…",
       "form.success": "Thank you — your message has been sent. I'll get back to you soon.",
       "form.error": "Sorry, the message couldn't be sent. Please try again or use WhatsApp or email.",
-      "form.notConfigured": "The online form isn't connected yet, so this message was not sent.",
-      "form.notConfiguredAlt": "Please send it another way:",
+      "form.notConfigured": "Your message is ready.",
+      "form.notConfiguredAlt": "Choose how to send it:",
       "form.copy": "Copy message", "form.copied": "Copied",
       "form.req": "Please fill in this field.", "form.badEmail": "Please enter a valid email address.",
 
@@ -828,8 +828,8 @@ window.SITE_DATA = {
       "form.submit": "إرسال الرسالة", "form.sending": "جارٍ الإرسال…",
       "form.success": "شكراً لك — تم إرسال رسالتك وسأرد عليك قريباً.",
       "form.error": "عذراً، تعذّر إرسال الرسالة. حاول مرة أخرى أو تواصل عبر واتساب أو البريد.",
-      "form.notConfigured": "النموذج الإلكتروني غير مفعّل بعد، لذلك لم تُرسل هذه الرسالة.",
-      "form.notConfiguredAlt": "يمكنك إرسالها بطريقة أخرى:",
+      "form.notConfigured": "رسالتك جاهزة.",
+      "form.notConfiguredAlt": "اختر طريقة الإرسال:",
       "form.copy": "نسخ الرسالة", "form.copied": "تم النسخ",
       "form.req": "يرجى ملء هذا الحقل.", "form.badEmail": "يرجى إدخال بريد إلكتروني صحيح.",
 
