@@ -115,6 +115,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .dental-feature img {width:100%;height:auto;border-radius:10px;display:block}
     .dental-feature p {margin:12px 0;line-height:1.7}
     .dental-feature p[lang=ar] {font-family:Cairo,sans-serif}
+    .campaign-feature {border:1px solid #c9a45c55;border-radius:16px;background:#191711;padding:18px;margin:0 0 26px;display:grid;gap:20px}
+    .campaign-strip {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    .campaign-strip img {width:100%;height:auto;border-radius:10px;display:block}
+    .campaign-feature p {margin:10px 0;line-height:1.7}
+    .campaign-feature p[lang=ar] {font-family:Cairo,sans-serif}
+    .campaign-feature .btn {margin-top:8px}
+    @media (max-width:640px) {.campaign-strip {grid-template-columns:repeat(2,minmax(0,1fr))}}
     .dental-links {display:flex;gap:18px;flex-wrap:wrap;align-items:center;color:#ebcd91}
   </style>
 </head>
@@ -265,6 +272,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           <h2 class="h2" id="portfolioTitle" data-i18n="portfolio.title">AI video ads and commercial projects</h2>
           <p class="sec-intro" data-i18n="portfolio.intro">Watch real estate ads, product videos and short promos. Each project is marked as client work or a creative concept.</p>
         </header>
+
+        <article class="campaign-feature">
+          <a class="campaign-strip" href="/kitkat-campaign/" aria-label="View the KitKat concept campaign"><img src="/assets/images/kitkat/enough-is-enough-560.webp" alt="" loading="lazy" width="560" height="700"><img src="/assets/images/kitkat/unzip-your-day-560.webp" alt="" loading="lazy" width="560" height="700"><img src="/assets/images/kitkat/five-minutes-full-party-560.webp" alt="" loading="lazy" width="560" height="700"><img src="/assets/images/kitkat/back-but-better-560.webp" alt="" loading="lazy" width="560" height="700"></a>
+          <div>
+            <p class="kicker">CONCEPT CAMPAIGN · 8 POSTERS</p>
+            <h3 class="h3">KitKat: Break the Rules of Routine</h3>
+            <p>One workday in eight posters: two chocolate fingers leave the desk, take five minutes and come back better.</p>
+            <p dir="rtl" lang="ar">يوم شغل واحد في ٨ بوسترات: صباعين شوكولاتة سابوا المكتب، خدوا بريك ٥ دقايق ورجعوا أحسن.</p>
+            <a class="btn btn--primary" href="/kitkat-campaign/">View campaign · شوف الحملة</a>
+          </div>
+        </article>
 
         <nav class="work-routes" aria-label="Video services">
           <a href="/ai-video-ads/">AI video ads <span lang="ar">إعلانات الفيديو</span></a>
