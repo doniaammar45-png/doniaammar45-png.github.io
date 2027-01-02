@@ -353,7 +353,27 @@
     } else build();
   }
 
+  function labelDesigns() {
+    $$("#designGrid [data-design]").forEach((a) => {
+      const d = (D.designs || []).find((x) => x.file === a.dataset.design);
+      if (!d) return;
+      a.setAttribute("aria-label", `${t("designs.open")}: ${L(d.title)}`);
+      $("img", a).alt = `${L(d.title)} — ${L(d.field)}`;
+    });
+  }
+  function openDesign(a) {
+    const d = (D.designs || []).find((x) => x.file === a.dataset.design);
+    if (!d) return false;
+    openModal(`<figure class="design-view" style="margin:0"><img src="${esc(a.getAttribute("href"))}" alt="${esc(L(d.title))}" width="${d.w}" height="${d.h}"><figcaption><h2 id="modalTitle">${esc(L(d.title))}</h2><p>${esc(L(d.field))} · ${esc(t("portfolio.concept"))}</p></figcaption></figure>`, a);
+    return true;
+  }
+
   function setupPortfolio() {
+    $("#designGrid").addEventListener("click", (e) => {
+      const a = e.target.closest("[data-design]");
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (openDesign(a)) e.preventDefault();
+    });
     $("#projectFilters").addEventListener("click", (e) => {
       const b = e.target.closest("[data-filter]");
       if (!b || b.dataset.filter === projFilter) return;
@@ -851,6 +871,7 @@
     renderEdu();
     renderServices();
     renderFilters();
+    labelDesigns();
     renderProjects(false);
     renderCases();
     renderDashboard();

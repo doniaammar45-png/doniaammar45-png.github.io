@@ -213,6 +213,19 @@ window.SITE_DATA = {
     { id: "campaigns",  label: { en: "Marketing Campaigns", ar: "حملات تسويقية" } }
   ],
 
+  /* Designs (images) shown first in the portfolio section -------------------
+     file → name of the image in assets/images/clinic-designs/
+            (needs file.webp and a smaller file-800.webp)
+     w, h → real size of the full image in pixels
+     A new design also needs its <a class="design"> line in index.html.      */
+  designs: [
+    { file: "smile-plan", w: 1408, h: 1136, title: { en: "Every smile has a plan", ar: "كل ابتسامة ليها خطة" }, field: { en: "Dental clinic", ar: "عيادة أسنان" } },
+    { file: "dental-implants", w: 1360, h: 768, title: { en: "Every tooth has its place", ar: "كل سن له مكان" }, field: { en: "Dental implants", ar: "زراعة الأسنان" } },
+    { file: "general-surgery", w: 1600, h: 899, title: { en: "The decision starts with understanding the case", ar: "القرار بيبدأ بفهم الحالة" }, field: { en: "General surgery", ar: "جراحة عامة ومناظير" } },
+    { file: "before-endoscopy", w: 1600, h: 899, title: { en: "Before the endoscopy, ask", ar: "قبل المنظار... اسأل" }, field: { en: "Gastroenterology", ar: "جهاز هضمي ومناظير" } },
+    { file: "bariatric-questions", w: 1600, h: 899, title: { en: "Before the decision, ask", ar: "قبل القرار... اسأل" }, field: { en: "Bariatric surgery", ar: "جراحات السمنة" } }
+  ],
+
   /* Projects ----------------------------------------------------------------
      HOW TO ADD A VIDEO:
        video.url   → a YouTube link, YouTube Shorts link, Vimeo link,
@@ -669,6 +682,10 @@ window.SITE_DATA = {
       "portfolio.kicker": "Portfolio",
       "portfolio.title": "AI video ads and commercial projects",
       "portfolio.intro": "Watch real estate ads, product videos and short promos. Each project is marked as client work or a creative concept.",
+      "designs.kicker": "Concept designs · 5 clinic ads",
+      "designs.title": "Social media designs for medical clinics",
+      "designs.intro": "Arabic ad designs for dental, surgery and endoscopy clinics. Each one answers a question patients ask before they book.",
+      "designs.open": "View design",
       "portfolio.filter": "Filter projects",
       "portfolio.play": "Play video", "portfolio.view": "View project",
       "portfolio.concept": "Concept Project", "portfolio.client": "Client Project",
@@ -772,6 +789,10 @@ window.SITE_DATA = {
       "portfolio.kicker": "الأعمال",
       "portfolio.title": "نماذج إعلانات الفيديو بالذكاء الاصطناعي",
       "portfolio.intro": "شوف إعلانات عقارية وفيديوهات منتجات ومقاطع ترويجية قصيرة. كل مشروع موضّح إذا كان لعميل أو نموذجًا إبداعيًا.",
+      "designs.kicker": "نماذج تصميم · ٥ إعلانات عيادات",
+      "designs.title": "تصميمات سوشيال ميديا للعيادات",
+      "designs.intro": "إعلانات لعيادات الأسنان والجراحة والمناظير، كل تصميم بيرد على سؤال بيدور في بال المريض قبل ما يحجز.",
+      "designs.open": "عرض التصميم",
       "portfolio.filter": "تصفية المشاريع",
       "portfolio.play": "تشغيل الفيديو", "portfolio.view": "عرض المشروع",
       "portfolio.concept": "مشروع فكرة", "portfolio.client": "مشروع لعميل",

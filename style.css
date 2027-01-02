@@ -352,6 +352,21 @@ html[lang="ar"] .hero__name { letter-spacing: 0; line-height: 1.2; font-weight: 
 @media (max-width: 1000px) { .services { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .services { grid-template-columns: 1fr; } }
 
+/* --- designs (image gallery, first in the portfolio) --- */
+.designs { margin: 0 0 44px; }
+.designs__intro { margin: 10px 0 22px; color: var(--ink-2); max-width: 62ch; }
+.designs__grid { display: flex; flex-wrap: wrap; gap: 16px; }
+/* Width follows each image's ratio, so a row keeps one height with no cropping. */
+.design { flex: var(--r) 1 calc(var(--r) * 190px); aspect-ratio: var(--r); overflow: hidden; border-radius: 14px; border: 1px solid var(--line-2); background: var(--bg-3); transition: border-color .4s, transform .5s var(--ease); }
+.design:nth-child(-n+2) { flex-basis: calc(var(--r) * 330px); }
+.design img { width: 100%; height: 100%; object-fit: cover; }
+.design:hover { transform: translateY(-4px); border-color: rgba(232,213,176,.45); }
+.design-view { padding: 64px clamp(12px, 2.5vw, 28px) 24px; text-align: center; }
+.design-view img { margin-inline: auto; width: auto; height: auto; max-width: 100%; max-height: 74dvh; border-radius: 12px; }
+.design-view h2 { margin: 16px 0 4px; font: 600 20px/1.35 var(--f-head); }
+.design-view p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+@media (max-width: 760px) { .design, .design:nth-child(-n+2) { flex: 1 1 100%; } }
+
 /* --- filters --- */
 .filters { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 12px; margin-bottom: 8px; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
 .chip {
